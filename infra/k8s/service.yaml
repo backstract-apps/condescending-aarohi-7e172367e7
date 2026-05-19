@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: condescending-aarohi-7e172367e7-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: condescending-aarohi-7e172367e7
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
